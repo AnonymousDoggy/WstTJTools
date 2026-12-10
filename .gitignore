@@ -1,4 +1,4 @@
-# 构建产物
+# 构建产物（可由 build_win32.bat 重新生成）
 /build/
 /build-cmake/
 /dist/
@@ -6,8 +6,8 @@
 /WstTJTools_win32/
 *.zip
 
-# 本地 Qt 工具链（体积较大，不入库）
-/.toolchain/
+# 注意：.toolchain/（Qt 5.15.2 msvc2019 x86）已入库，
+# 用于在未安装 Qt 的纯净环境中直接编译打包，请勿忽略。
 
 # IDE
 /.vscode/
