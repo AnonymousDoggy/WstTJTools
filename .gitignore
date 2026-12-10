@@ -1,0 +1,19 @@
+# 构建产物
+/build/
+/build-cmake/
+/dist/
+/dist-cmake/
+/WstTJTools_win32/
+*.zip
+
+# 本地 Qt 工具链（体积较大，不入库）
+/.toolchain/
+
+# IDE
+/.vscode/
+/.trae/
+
+# 其他
+*.user
+.DS_Store
+Thumbs.db
